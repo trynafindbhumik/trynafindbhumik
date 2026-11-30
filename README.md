@@ -1,17 +1,49 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Bhumik%20Jain&fontSize=68&fontAlignY=38&animation=twinkling&desc=Full%20Stack%20%7C%20GenAI%20%26%20Agentic%20Systems%20Engineer&descFontSize=20&descAlignY=60&theme=tokyonight" width="100%" alt="Bhumik Jain Banner" />
+  <!-- Minimal Sleek SVG Header -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 180" width="100%" height="180">
+    <defs>
+      <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#3b82f6" />
+        <stop offset="50%" stop-color="#8b5cf6" />
+        <stop offset="100%" stop-color="#ec4899" />
+      </linearGradient>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0f172a" />
+        <stop offset="50%" stop-color="#1e1b4b" />
+        <stop offset="100%" stop-color="#0f172a" />
+      </linearGradient>
+      <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+        <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#8b5cf6" flood-opacity="0.35"/>
+      </filter>
+    </defs>
+    <rect width="850" height="180" rx="16" fill="url(#bg)" stroke="#334155" stroke-width="1.5" />
+    <circle cx="60" cy="90" r="3" fill="#38bdf8" opacity="0.6"/>
+    <circle cx="790" cy="50" r="4" fill="#a855f7" opacity="0.4"/>
+    <circle cx="740" cy="130" r="2.5" fill="#ec4899" opacity="0.5"/>
+    <circle cx="110" cy="40" r="2" fill="#818cf8" opacity="0.5"/>
+    <text x="50%" y="42%" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="46" fill="url(#glow)" filter="url(#shadow)">
+      BHUMIK JAIN
+    </text>
+    <text x="50%" y="68%" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="500" font-size="16" fill="#94a3b8" letter-spacing="3">
+      FULL STACK &amp; GEN AI DEVELOPER
+    </text>
+    <text x="50%" y="84%" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace" font-size="13" fill="#38bdf8">
+      AGENTIC WORKFLOWS • HIGH-THROUGHPUT AI GATEWAYS • SSE STREAMING
+    </text>
+  </svg>
+
+  <br/>
 
   <!-- Dynamic Typing Subtitle -->
   <a href="https://trynafindbhumik.xyz">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&random=false&width=620&lines=Building+Scalable+GenAI+%26+Agentic+Workflows;Next.js+16+%7C+TypeScript+%7C+Python+(FastAPI);High-Throughput+AI+Gateways+%26+SSE+Streaming;Distributed+Systems+%26+Full-Stack+Engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&random=false&width=620&lines=Building+Production+GenAI+%26+Agentic+Workflows;Next.js+16+%7C+TypeScript+%7C+Python+(FastAPI);High-Throughput+AI+Gateways+%26+SSE+Streaming;Distributed+Systems+%26+Full-Stack+Engineering" alt="Typing SVG" />
   </a>
 
   <p align="center">
     📍 Delhi, India &nbsp;•&nbsp; 
     🌐 <a href="https://trynafindbhumik.xyz"><b>trynafindbhumik.xyz</b></a> &nbsp;•&nbsp; 
-    ✉️ <a href="mailto:bhumikjain925@gmail.com"><b>bhumikjain925@gmail.com</b></a>
+    ✉️ <a href="mailto:hello@trynafindbhumik.xyz"><b>hello@trynafindbhumik.xyz</b></a>
   </p>
 
   <!-- Social Badges -->
@@ -49,59 +81,6 @@ specialization:
   - Enterprise AI Gateways, token telemetry, & prompt injection security guardrails
 current_focus: Architecting resilient multi-agent services & high-performance web platforms
 ```
-
----
-
-### 🚀 Featured Production Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🛡️ NexusKey</h3>
-      <p><b>Enterprise AI Gateway Proxy & Token Telemetry Engine</b></p>
-      <p>High-throughput reverse proxy with virtual API key governance, per-project budget guardrails, and sub-12ms overhead across 10,000+ proxy calls/day.</p>
-      <ul>
-        <li>Real-time token estimation & usage analytics (prompt & completion)</li>
-        <li>Dark-mode telemetry dashboard with custom SVG analytics</li>
-      </ul>
-      <p><b>Tech:</b> <code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>FastAPI/Express</code> <code>SSE</code> <code>SQLite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">⚡ TaskFlow</h3>
-      <p><b>Real-Time Collaborative Workspace & AI Assistant</b></p>
-      <p>Full-stack project management platform with real-time Kanban board synchronization and an embedded AI workspace drawer.</p>
-      <ul>
-        <li>Real-time state sync with Socket.IO rooms & Redis Pub/Sub</li>
-        <li>AI workspace drawer executing automated board state mutations</li>
-      </ul>
-      <p><b>Tech:</b> <code>Next.js App Router</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Redis</code></p>
-      <p>🔗 <a href="https://taskflow.trynafindbhumik.xyz">Live Demo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">⛳ Golf Concierge AI</h3>
-      <p><b>Multi-Agent Travel Assistant & Tool Calling System</b></p>
-      <p>Production AI concierge coordinating multi-turn travel booking conversations, hotel pricing, and course availability via external APIs.</p>
-      <ul>
-        <li>Structured function calling returning typed JSON UI cards</li>
-        <li>Hardened against prompt injection with IP-based rate limiting</li>
-      </ul>
-      <p><b>Tech:</b> <code>FastAPI</code> <code>Python</code> <code>LiteLLM</code> <code>Next.js</code> <code>SlowAPI</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🎬 CineMatch</h3>
-      <p><b>Full-Stack Movie Discovery & Recommendation Platform</b></p>
-      <p>End-to-end media platform pairing a high-concurrency Go REST API with a reactive modern web interface.</p>
-      <ul>
-        <li>Instantaneous title search & recommendations across 10,000+ movies</li>
-        <li>Optimized client-side cache invalidation and query deduplication</li>
-      </ul>
-      <p><b>Tech:</b> <code>Go (Golang)</code> <code>Next.js</code> <code>REST APIs</code> <code>Tailwind CSS</code> <code>OpenAPI</code></p>
-      <p>🔗 <a href="https://github.com/trynafindbhumik/cinematch">Repository</a></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -147,7 +126,7 @@ current_focus: Architecting resilient multi-agent services & high-performance we
         <img src="https://github-readme-stats.vercel.app/api?username=trynafindbhumik&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Bhumik's GitHub Stats" />
       </td>
       <td align="center" width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=trynafindbhumik&theme=tokyonight&hide_border=true&background=0D1117" alt="Bhumik's GitHub Streak" />
+        <img src="https://streak-stats.demolab.com?user=trynafindbhumik&theme=tokyonight&hide_border=true&background=0D1117" alt="Bhumik's GitHub Streak" />
       </td>
     </tr>
     <tr>
@@ -161,23 +140,11 @@ current_focus: Architecting resilient multi-agent services & high-performance we
 
 ---
 
-### 📈 Contribution Habit & Streak Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=trynafindbhumik&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity Graph" />
-</div>
-
----
-
 <div align="center">
   
   <p><i>"Engineering resilient distributed backends and elegant agentic experiences."</i></p>
 
   <!-- Visitor Counter Badge -->
   <img src="https://komarev.com/ghpvc/?username=trynafindbhumik&label=Profile%20Views&color=61DAFB&style=flat-square" alt="Profile Views" />
-
-  <br/><br/>
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=100&section=footer&theme=tokyonight" width="100%" alt="Footer Wave" />
 
 </div>
