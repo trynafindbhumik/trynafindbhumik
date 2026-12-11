@@ -123,7 +123,7 @@ current_focus: Architecting resilient multi-agent services & high-performance we
   <table border="0">
     <tr>
       <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=trynafindbhumik&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Bhumik's GitHub Stats" />
+        <img src="https://github-stats-extended.vercel.app/api?username=trynafindbhumik&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Bhumik's GitHub Stats" />
       </td>
       <td align="center" width="50%">
         <img src="https://streak-stats.demolab.com?user=trynafindbhumik&theme=tokyonight&hide_border=true&background=0D1117" alt="Bhumik's GitHub Streak" />
@@ -131,7 +131,7 @@ current_focus: Architecting resilient multi-agent services & high-performance we
     </tr>
     <tr>
       <td align="center" colspan="2">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trynafindbhumik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=trynafindbhumik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
       </td>
     </tr>
   </table>
